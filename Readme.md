@@ -732,6 +732,14 @@ Si no se resuelve, revisa tu router o ISP:
 
 
 ## Tutorial de instalación de StrongVPN
+
+<!-- YOUTUBE_TUTORIAL_ES_STRONGVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/ep_ZRNNQx_Q" title="Cómo configurar StrongVPN en Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/ep_ZRNNQx_Q">Ver en YouTube: Cómo configurar StrongVPN en Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_ES_STRONGVPN_END -->
+
 Aprende cómo descargar e instalar StrongVPN. Tras pagar con el método anterior, elige tu dispositivo (iOS, Linux, Windows, Mac, Android); aquí usamos Windows como ejemplo. Para otros dispositivos, consulta mis otros artículos.
 
 ### Paso 1: Registra y descarga desde el sitio oficial
@@ -753,6 +761,14 @@ Usa la selección inteligente de nodos o elige manualmente. Basado en pruebas, R
 
 
 ## Tutorial de instalación de ExpressVPN
+
+<!-- YOUTUBE_TUTORIAL_ES_EXPRESSVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/7b0IlX50cpw" title="Cómo configurar ExpressVPN en Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/7b0IlX50cpw">Ver en YouTube: Cómo configurar ExpressVPN en Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_ES_EXPRESSVPN_END -->
+
 Aprende cómo descargar e instalar ExpressVPN. Tras pagar con el método anterior, elige tu dispositivo (iOS, Linux, Windows, Mac, Android); aquí usamos Mac como ejemplo. Para otros dispositivos, consulta mis otros artículos.
 
 ### Paso 1: Compra con oferta y descarga
@@ -778,6 +794,14 @@ Para desconectar, haz clic en el botón central (volverá a "Desconectado"). Cam
 
 
 ## Tutorial de instalación de Surfshark
+
+<!-- YOUTUBE_TUTORIAL_ES_SURFSHARK_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/DSB516eOzfo" title="Cómo configurar Surfshark en Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/DSB516eOzfo">Ver en YouTube: Cómo configurar Surfshark en Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_ES_SURFSHARK_END -->
+
 Aprende cómo descargar e instalar Surfshark. Tras pagar con el método anterior, elige tu dispositivo (iOS, Linux, Windows, Mac, Android); aquí usamos Windows como ejemplo. Para otros dispositivos, consulta mis otros artículos.
 
 ### Descarga e instalación desde el sitio oficial
@@ -796,6 +820,14 @@ Haz clic en el botón "Conectado" para iniciar. Verás una pantalla de Surfshark
 
 
 ## Tutorial de instalación de FlowVPN
+
+<!-- YOUTUBE_TUTORIAL_ES_FLOWVPN_START -->
+<div style="position:relative;width:100%;padding-top:56.25%;margin:1rem 0;">
+  <iframe src="https://www.youtube-nocookie.com/embed/2qdvNKPgHLU" title="Cómo configurar FlowVPN en Windows" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;inset:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<p><a href="https://youtu.be/2qdvNKPgHLU">Ver en YouTube: Cómo configurar FlowVPN en Windows</a></p>
+<!-- YOUTUBE_TUTORIAL_ES_FLOWVPN_END -->
+
 Aprende cómo descargar e instalar FlowVPN. Tras pagar con el método anterior, elige tu dispositivo (iOS, Linux, Windows, Mac, Android); aquí usamos Windows como ejemplo. Para otros dispositivos, consulta mis otros artículos.  
 <img src="./image/flowvpn/5.PNG" alt="Descarga FlowVPN" width="1000"/>
 
