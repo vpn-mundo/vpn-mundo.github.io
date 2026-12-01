@@ -110,11 +110,10 @@ Divulgación: podemos recibir una comisión por compras realizadas desde los enl
 
 <!-- NEWS_START -->
 #### 1 de diciembre de 2026: noticias de VPN, privacidad y ciberseguridad
-- **ExpressVPN ya está disponible en dispositivos Amazon Vega OS compatibles**: los usuarios de Fire TV, incluido Fire TV Stick 4K Select, pueden instalar la app desde Amazon Appstore y controlar la conexión con el mando. [Anuncio oficial](https://www.expressvpn.com/blog/expressvpn-amazon-vega-os/)
-- **Vega OS puede enviar algunas consultas DNS fuera del túnel VPN**: ExpressVPN explica que es un comportamiento del sistema operativo que afecta a las apps VPN en general; el tráfico cifrado sigue protegido, pero conviene conocer esta limitación. [Nota oficial](https://www.expressvpn.com/support/troubleshooting/dns-queries-vega-os/)
-- **Proton VPN publica en beta un nuevo núcleo de protocolos**: Proton Protocols ya puede probarse en Windows, Android, iOS/iPadOS y Linux, con el objetivo de mejorar estabilidad, resistencia a la censura y desarrollo multiplataforma. [Publicación oficial](https://protonvpn.com/blog/introducing-proton-protocols)
-- **ExpressVPN publica su informe de transparencia del primer semestre de 2026**: la empresa afirma que ninguna solicitud reveló actividad VPN o registros de conexión; recibió 392 envíos de seguridad y clasificó 42 informes únicos como válidos. [Informe oficial](https://www.expressvpn.com/blog/transparency-report-h1-2026/)
-- **Mullvad Android 2026.9-beta1 añade multihop condicional**: la beta incorpora un mapa interactivo, multihop automático cuando la configuración lo requiere y una búsqueda mejorada; todavía no es una versión estable general. [Registro oficial](https://github.com/mullvad/mullvadvpn-app/blob/main/android/CHANGELOG.md)
+- **Firefox 161 permite activar la VPN por sitio web**: En el navegador de escritorio y donde el servicio esté disponible, puedes elegir qué webs lo usan. Las reglas no cubren las demás aplicaciones del ordenador. [Notas de Mozilla](https://blog.mozilla.org/en/firefox/firefox-161-updates/)
+- **INCIBE ofrece una guía de compras seguras para Black Friday y Cyber Monday**: En España, comprueba la identidad de la tienda y su política de devolución antes de pagar. Una VPN no verifica si el comercio es legítimo. [Guía de INCIBE](https://www.incibe.es/sites/default/files/docs/infografia-comprar-seguro-blackfriday-cybermonday.pdf)
+- **Proton VPN corrige cierres de sesión inesperados en Firefox**: La versión 1.3.11 de la extensión, publicada el 22 de noviembre, corrige un problema poco frecuente que podía cerrar la sesión. [Historial de la extensión](https://addons.mozilla.org/en-GB/firefox/addon/proton-vpn-firefox-extension/versions/)
+- **ExpressVPN llega a los Fire TV compatibles con Vega OS**: El Fire TV Stick 4K Select permite instalar la app desde Amazon Appstore. El proveedor avisa de que algunas consultas DNS pueden salir del túnel en Vega OS. [Anuncio](https://www.expressvpn.com/blog/expressvpn-amazon-vega-os/) · [Nota sobre DNS](https://www.expressvpn.com/support/troubleshooting/dns-queries-vega-os/)
 <!-- NEWS_END -->
 
 > ## Navegación de contenido del artículo
