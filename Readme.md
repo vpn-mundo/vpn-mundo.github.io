@@ -1,11 +1,11 @@
 ﻿---
 layout: default
-title: "Mejores VPN 2026 para streaming, viajes y Wi-Fi público - pruebas diarias"
-description: "VPN Mundo compara StrongVPN, ExpressVPN, Surfshark y FlowVPN para ver Netflix, Disney+, Prime Video, deportes en directo, viajar seguro y proteger el Wi-Fi público. Incluye pruebas de velocidad actualizadas a diario."
+title: "Mejores VPN 2026 para streaming, viajes y Wi-Fi público"
+description: "VPN Mundo compara StrongVPN, ExpressVPN, Surfshark y FlowVPN para ver Netflix, Disney+, Prime Video, deportes en directo, viajar seguro y proteger el Wi-Fi público. Incluye un historial de mediciones de velocidad."
 ---
 
 # Mejores VPN 2026 para streaming, viajes y Wi-Fi público
-**Última actualización: 1 de diciembre de 2026 - VPN Mundo**
+**Última actualización: 8 de diciembre de 2026 - VPN Mundo**
 
 VPN Mundo no trata a España y Latinoamérica como un único mercado. La misma oferta en dólares puede ser razonable en un país y muy cara en otro; RTVE Play no es ViX, Movistar Plus+ no es Claro video y una tarjeta aceptada en España puede fallar en Argentina, México, Colombia o Chile. Por eso comparamos primero la ruta real, la moneda y la plataforma, y solo después la marca.
 
@@ -62,11 +62,13 @@ Usamos como referencia 1 USD ≈ 0,86 EUR. En Latinoamérica, convierte el **tot
 
 Empieza con [StrongVPN](https://strongvpn.com/es/?tr_aid=60d96b5810e50&chan=w_github_es&data1=es-home&data2=30min_test). Si el uso principal funciona, su menor coste anual se convierte en una ventaja real. Si falla y el soporte o la app importan más que el precio, entonces ExpressVPN tiene sentido.
 
-## Gráfica diaria de velocidad
+## Historial de velocidad
 
 La velocidad depende de país, operador, servidor, protocolo y horario. Esta gráfica compara los cuatro proveedores bajo el mismo proyecto y ayuda a detectar tendencias; no promete el mismo resultado en tu conexión.
 
-<img src="./image/speed_test/vpn_speed_test_combined.png" alt="Prueba diaria de velocidad de StrongVPN, ExpressVPN, Surfshark y FlowVPN" width="1000"/>
+<img src="./image/speed_test/vpn_speed_test_combined.png?v=20261206-aws-5aa38737" alt="Mediciones de velocidad VPN" width="1000"/>
+
+Registros de AWS hasta el 6 de diciembre de 2026: promedios de descarga y subida por periodo. Estos datos no miden el rendimiento por región ni la tasa de reproducción.
 
 StrongVPN no necesita ganar cada medición. Debe ofrecer velocidad suficiente para el caso principal y mantener la ventaja de coste anual. ExpressVPN queda como ruta premium, Surfshark para hogares con muchos equipos y FlowVPN para una prueba corta.
 
@@ -159,7 +161,7 @@ Divulgación: podemos recibir una comisión por compras realizadas desde los enl
 > ### 20. [Configuración y consejos para BitTorrent con VPN](#configuracion-y-consejos-para-bittorrent-con-vpn)
 > ### 21. [VPN para Apple TV](#vpn-para-apple-tv)
 > #### 23.1 [Limitaciones de VPN y soluciones](#limitaciones-de-vpn-y-soluciones)
-**Última actualización: 1 de diciembre de 2026**
+**Última actualización: 8 de diciembre de 2026**
 
 >**Esta guía se centra en el uso real de una VPN para streaming, viajes, trabajo remoto y privacidad. Muchos comparadores repiten listas de marcas sin explicar si la VPN sirve para ver una plataforma concreta, proteger una conexión en Wi-Fi público o mantener buena velocidad durante una videollamada. Aquí reunimos pruebas de velocidad, tutoriales de instalación y criterios prácticos para elegir sin perder dinero.**
 
@@ -1133,6 +1135,8 @@ _Nota: Si compras a través de estos enlaces, podemos ganar una comisión, pero 
 
 <a name="Informe detallado de pruebas de velocidad de VPN"></a>
 ## Informe detallado de pruebas de velocidad de VPN
+
+Las cifras por región y plataforma de esta sección son ejemplos orientativos, no tasas de conexión o reproducción medidas.
 
 ### Pruebas de velocidad de VPN en regiones globales
 <a name="Pruebas de velocidad de VPN en regiones globales"></a>
