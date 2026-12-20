@@ -5,7 +5,7 @@ description: "VPN Mundo compara StrongVPN, ExpressVPN, Surfshark y FlowVPN para 
 ---
 
 # Mejores VPN 2026 para streaming, viajes y Wi-Fi público
-**Última actualización: 8 de diciembre de 2026 - VPN Mundo**
+**Última actualización: 20 de diciembre de 2026 - VPN Mundo**
 
 VPN Mundo no trata a España y Latinoamérica como un único mercado. La misma oferta en dólares puede ser razonable en un país y muy cara en otro; RTVE Play no es ViX, Movistar Plus+ no es Claro video y una tarjeta aceptada en España puede fallar en Argentina, México, Colombia o Chile. Por eso comparamos primero la ruta real, la moneda y la plataforma, y solo después la marca.
 
@@ -111,7 +111,7 @@ No existe una única “mejor VPN en español”. Sí existe una primera compra 
 Divulgación: podemos recibir una comisión por compras realizadas desde los enlaces. Eso no cambia los límites de la prueba ni convierte una gráfica de velocidad en garantía de streaming.
 
 <!-- NEWS_START -->
-#### 1 de diciembre de 2026: noticias de VPN, privacidad y ciberseguridad
+#### 20 de diciembre de 2026: noticias de VPN, privacidad y ciberseguridad
 - **Firefox 161 permite activar la VPN por sitio web**: En el navegador de escritorio y donde el servicio esté disponible, puedes elegir qué webs lo usan. Las reglas no cubren las demás aplicaciones del ordenador. [Notas de Mozilla](https://blog.mozilla.org/en/firefox/firefox-161-updates/)
 - **INCIBE ofrece una guía de compras seguras para Black Friday y Cyber Monday**: En España, comprueba la identidad de la tienda y su política de devolución antes de pagar. Una VPN no verifica si el comercio es legítimo. [Guía de INCIBE](https://www.incibe.es/sites/default/files/docs/infografia-comprar-seguro-blackfriday-cybermonday.pdf)
 - **Proton VPN corrige cierres de sesión inesperados en Firefox**: La versión 1.3.11 de la extensión, publicada el 22 de noviembre, corrige un problema poco frecuente que podía cerrar la sesión. [Historial de la extensión](https://addons.mozilla.org/en-GB/firefox/addon/proton-vpn-firefox-extension/versions/)
@@ -161,7 +161,7 @@ Divulgación: podemos recibir una comisión por compras realizadas desde los enl
 > ### 20. [Configuración y consejos para BitTorrent con VPN](#configuracion-y-consejos-para-bittorrent-con-vpn)
 > ### 21. [VPN para Apple TV](#vpn-para-apple-tv)
 > #### 23.1 [Limitaciones de VPN y soluciones](#limitaciones-de-vpn-y-soluciones)
-**Última actualización: 8 de diciembre de 2026**
+**Última actualización: 20 de diciembre de 2026**
 
 >**Esta guía se centra en el uso real de una VPN para streaming, viajes, trabajo remoto y privacidad. Muchos comparadores repiten listas de marcas sin explicar si la VPN sirve para ver una plataforma concreta, proteger una conexión en Wi-Fi público o mantener buena velocidad durante una videollamada. Aquí reunimos pruebas de velocidad, tutoriales de instalación y criterios prácticos para elegir sin perder dinero.**
 
